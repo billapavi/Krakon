@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile:*)",
+      "Bash(./mvnw compile:*)",
+      "Bash(ls /c/Users/baseuser/IdeaProjects/Krakon/*.cmd)",
+      "Bash(ls /c/Users/baseuser/IdeaProjects/Krakon/mvnw*)",
+      "Bash(java -version)",
+      "Bash(grep -n \"package\\\\|class\\\\|record\\\\|import\" /c/Users/baseuser/IdeaProjects/Krakon/src/main/java/com/example/krakon/analysis/*.java)"
+    ]
+  }
+}
